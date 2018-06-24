@@ -14,6 +14,6 @@ easyjdbc支持部分常用的JPA注解，使得经过注解的实体可以像Hib
     * [3.2 多表查询](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
     * [3.3 分页查询](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
 
-* [3.动态映射](https://github.com/xphsc/easyjdbc/wiki/1.%E9%9B%86%E6%88%90%E9%80%9A%E7%94%A8easyjdbc)
+* [4.动态映射](https://github.com/xphsc/easyjdbc/wiki/1.%E9%9B%86%E6%88%90%E9%80%9A%E7%94%A8easyjdbc)
   
 
