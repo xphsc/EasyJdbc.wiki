@@ -5,6 +5,15 @@ easyjdbc支持部分常用的JPA注解，使得经过注解的实体可以像Hib
     * [1.1 和 Spring 集成](https://github.com/xphsc/easyjdbc/wiki/1.2-spring)
     * [1.2 和 Spring Boot 集成](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
 
-* [2.集成通用 easyjdbc](https://github.com/xphsc/easyjdbc/wiki/1.%E9%9B%86%E6%88%90%E9%80%9A%E7%94%A8easyjdbc)
+* [2.对象关系映射](https://github.com/xphsc/easyjdbc/wiki/1.%E9%9B%86%E6%88%90%E9%80%9A%E7%94%A8easyjdbc)
     * [2.1 简单示例](https://github.com/xphsc/easyjdbc/wiki/1.2-spring)
     * [2.2 数据库映射](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
+
+* [3.链式API](https://github.com/xphsc/easyjdbc/wiki/1.%E9%9B%86%E6%88%90%E9%80%9A%E7%94%A8easyjdbc)
+    * [3.1 简单示例](https://github.com/xphsc/easyjdbc/wiki/1.2-spring)
+    * [3.2 多表查询](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
+    * [3.3 分页查询](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
+
+* [3.动态映射](https://github.com/xphsc/easyjdbc/wiki/1.%E9%9B%86%E6%88%90%E9%80%9A%E7%94%A8easyjdbc)
+  
+
