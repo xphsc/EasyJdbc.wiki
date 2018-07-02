@@ -9,7 +9,7 @@
     * [2.2 数据库映射](https://github.com/xphsc/easyjdbc/wiki/2.3-database-mapping)
 
 * [3.链式API](https://github.com/xphsc/easyjdbc/wiki/1.%E9%9B%86%E6%88%90%E9%80%9A%E7%94%A8easyjdbc)
-    * [3.1 简单示例](https://github.com/xphsc/easyjdbc/wiki/1.2-spring)
+    * [3.1 简单示例](https://github.com/xphsc/easyjdbc/wiki/3.1-simple-chain)
     * [3.2 多表查询](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
     * [3.3 分页查询](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
 
