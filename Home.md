@@ -6,7 +6,7 @@ easyjdbc支持部分常用的JPA注解，使得经过注解的实体可以像Hib
     * [1.2 和 Spring Boot 集成](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
 * [2.使用通用 easyjdbc](https://github.com/xphsc/easyjdbc/wiki/use-easyjdbc)
 * [3.对象关系映射](https://github.com/xphsc/easyjdbc/wiki/3-Object-mapping)
-    * [3.1 简单示例](https://github.com/xphsc/easyjdbc/wiki/2.1-simple)
+    * [3.1 简单示例](https://github.com/xphsc/easyjdbc/wiki/3.1-simple)
     * [3.2 单表操作Example示例](https://github.com/xphsc/easyjdbc/wiki/2.2-Example)
     * [3.3 数据库映射](https://github.com/xphsc/easyjdbc/wiki/2.3-database-mapping)
 
