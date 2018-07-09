@@ -9,8 +9,8 @@ public  interface  UserDao extends EasyJdbcDao<User> {
 
     
 }
-
-public  class UserDaoImpl extends SimpleJdbcDao<User> {
+@Repository
+public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
 
     
 }
