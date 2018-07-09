@@ -13,7 +13,7 @@ easyjdbc支持部分常用的JPA注解，使得经过注解的实体可以像Hib
 * [4.链式API](https://github.com/xphsc/easyjdbc/wiki/3-chain-API)
     * [4.1 简单示例](https://github.com/xphsc/easyjdbc/wiki/4.1-simple-chain)
     * [4.2 多表查询](https://github.com/xphsc/easyjdbc/wiki/4.2-multi-table-query)
-    * [4.3 分页查询](https://github.com/xphsc/easyjdbc/wiki/3.3-page-query)
+    * [4.3 分页查询](https://github.com/xphsc/easyjdbc/wiki/4.3-page-query)
 
 * [5.动态映射](https://github.com/xphsc/easyjdbc/wiki/4-dynamic-mapping)
   
