@@ -3,7 +3,7 @@
  @Autowired
     private EasyJdbcTemplate easyJdbcTemplate;
 ~~~
-## 2.集成接口和实现类（EasyJdbcDao<泛型>,SimpleJdbcDao<泛型>）
+## 2.继承接口和实现类（EasyJdbcDao<泛型>,SimpleJdbcDao<泛型>）
 ~~~
 public  interface  UserDao extends EasyJdbcDao<User> {
 
@@ -15,7 +15,7 @@ public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
     
 }
 ~~~
-## 集成接口方法如下：
+## 继承接口方法如下：
     EasyJdbcTemplate getEasyJdbcTemplate();
 
     int insert(Object var1);
