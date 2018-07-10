@@ -1,9 +1,9 @@
-## bean注入方式
+## 1.bean注入方式
 ~~~
  @Autowired
     private EasyJdbcTemplate easyJdbcTemplate;
 ~~~
-## 集成接口和实现类（EasyJdbcDao<泛型>,SimpleJdbcDao<泛型>）
+## 2.集成接口和实现类（EasyJdbcDao<泛型>,SimpleJdbcDao<泛型>）
 ~~~
 public  interface  UserDao extends EasyJdbcDao<User> {
 
