@@ -15,7 +15,7 @@ public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
     
 }
 ~~~
-## 方法如下：
+## 集成接口方法如下：
     EasyJdbcTemplate getEasyJdbcTemplate();
 
     int insert(Object var1);
