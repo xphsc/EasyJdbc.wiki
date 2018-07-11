@@ -19,3 +19,14 @@ List<UserVO > vos = easyJdbcTemplate.selector()
 .limit(20)//查询条数
 .list();//查询
 ~~~
+## 通过mapping动态组装对象
+~~~
+List<UserDTO > vos = easyJdbcTemplate.selector()
+                .SELECT("u.id,u.user_name")//select 语句
+                .FROM("t_user u")//from语句
+                .WHERE("u.id=?")//where语句
+                .mapping("id","userId") //数据库t_user表字段id映射DTO对象UserDTO字段userId
+                .parameters("1").entityClass(UserDTO .class)//要组装的类
+                .limit(20)//查询条数
+                .list();//查询
+~~~
