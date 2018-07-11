@@ -13,7 +13,7 @@ public class UserVO {
 List<UserVO > vos = easyJdbcTemplate.selector()
 .SELECT("u.id as user_id,u.user_name")//select 语句
 .FROM("t_userr u")//from语句
-.WHERE("o.user_id=?")//where语句
+.WHERE("u.user_id=?")//where语句
  .parameters("1");
 .entityClass(UserVO .class)//要组装的类
 .limit(20)//查询条数
