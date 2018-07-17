@@ -46,6 +46,8 @@ public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
 
     <T> List<T> findAll(Class<?> var1);
 
+    <T> List<T> findByIds(Iterable values);
+
     int count();
 
     EasyJdbcSelector selector();
