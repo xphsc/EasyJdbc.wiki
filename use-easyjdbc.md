@@ -16,6 +16,7 @@ public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
 }
 ~~~
 ## 继承接口方法如下：
+~~~
 EasyJdbcTemplate getEasyJdbcTemplate();
 int insert(Object persistent);
 int batchInsert(List<?> persistents);
@@ -34,3 +35,4 @@ int countByExample(Example example) ;
 int count();
 EasyJdbcSelector selector();
 Example example();
+~~~
