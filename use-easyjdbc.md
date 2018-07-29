@@ -16,40 +16,21 @@ public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
 }
 ~~~
 ## 继承接口方法如下：
-    EasyJdbcTemplate getEasyJdbcTemplate();
-
-    int insert(Object var1);
-
-    int batchInsert(List<?> var1);
-
-    <T> T getByPrimaryKey(Object var1);
-
-    int deleteByPrimaryKey(Object var1);
-
-    int deleteByPrimaryKey(Class<?> var1, Object var2);
-
-    int update(Object var1);
-
-    int batchUpdate(List<?> var1);
-
-    <T> T getByPrimaryKey(Class<?> var1, Object var2);
-
-    <T> T getByExample(Example var1);
-
-    <T> List<T> findByExample(Example var1);
-
-    int countByExample(Example var1);
-
-    <T> PageInfo<T> findByPage(Example var1);
-
-    <T> List<T> findAll();
-
-    <T> List<T> findAll(Class<?> var1);
-
-    <T> List<T> findByIds(Iterable values);
-
-    int count();
-
-    EasyJdbcSelector selector();
-
-    Example example();
+EasyJdbcTemplate getEasyJdbcTemplate();
+int insert(Object persistent);
+int batchInsert(List<?> persistents);
+<T> T getByPrimaryKey(Object primaryKeyValue);
+int deleteByPrimaryKey(Object primaryKeyValue);
+int deleteByIds(Iterable primaryKeyValues);
+int update(Object persistent);
+int batchUpdate(List<?> persistents);
+<T> T getByExample(Example example);
+<T> List<T> findByExample(Example example);
+int countByExample(Example example) ;
+<T> PageInfo<T> findByPage(Example example);
+<T> List<T> findAll();
+<T> PageInfo<T> findAll(PageInfo pageInfo);
+<T> List<T> findByIds(Iterable values);
+int count();
+EasyJdbcSelector selector();
+Example example();
