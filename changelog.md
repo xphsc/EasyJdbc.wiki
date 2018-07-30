@@ -10,7 +10,7 @@
 
 
 1.0.3
-* .更换 JPA规范包，使用avax.persistence-api
+* .更换 JPA规范包，使用javax.persistence-api
 * .增加聚合函数查询
 * .增加查询方法findByIds(Iterable values);
 
