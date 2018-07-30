@@ -7,7 +7,7 @@
 * .增加Example聚合函数查询 HAVING条件查询
 * .增加批量删除方法deleteByIds(Iterable primaryKeyValues)根据ids;
 
-easyjdbc-spring-boot-starter
+easyjdbc-spring-boot-starter 更新到 1.0.2版本
 * 升级easyjdbc到1.0.4
 
 1.0.3
