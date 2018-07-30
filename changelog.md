@@ -11,7 +11,7 @@ easyjdbc-spring-boot-starter 更新到 1.0.2版本
 * 升级easyjdbc到1.0.4
 
 1.0.3
-* .更换 JPA规范包，使用javax.persistence-api
+* .更换 JPA规范包并升级，使用javax.persistence-api
 * .增加Example聚合函数查询
 * .增加查询方法findByIds(Iterable values);
 
