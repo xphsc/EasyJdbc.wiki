@@ -17,4 +17,5 @@ easyjdbc支持部分常用的JPA注解，使得经过注解的实体可以像Hib
 
 * [5.动态映射](https://github.com/xphsc/easyjdbc/wiki/5-dynamic-mapping)
   
-
+* [6.更新日志](https://github.com/xphsc/easyjdbc/wiki/5-dynamic-mapping)
+  
