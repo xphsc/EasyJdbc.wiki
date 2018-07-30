@@ -15,4 +15,4 @@
 
 * [5.动态映射](https://github.com/xphsc/easyjdbc/wiki/5-dynamic-mapping)
   
-
+* [6.更新日志](https://github.com/xphsc/easyjdbc/wiki/changelog)
