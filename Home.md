@@ -3,7 +3,7 @@ easyjdbc支持部分常用的JPA注解，使得经过注解的实体可以像Hib
 
 ## 计划 
 ~~~
-下个版本支持继承接口EasyJdbcDao<泛型>无需继承实现类
+下个版本easyjdbc(1.0.6)以及以上版本支持继承接口EasyJdbcDao<泛型>无需继承实现类
 支持sql注解
 @select(value="select * from t_user",entityClass=User.Class)
 ~~~
