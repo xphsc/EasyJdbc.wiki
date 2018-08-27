@@ -24,6 +24,7 @@ public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
 /**
   * 使用的注解,默认是@EasyDao 设置能使用@Repository注解,推荐@Repository
   */
+@Repository
 public  interface  UserDao extends EasyJdbcDao<User> {
 
 }
