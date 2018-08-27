@@ -4,6 +4,7 @@
     private EasyJdbcTemplate easyJdbcTemplate;
 ~~~
 ## 2.继承接口和实现类（EasyJdbcDao<泛型>,SimpleJdbcDao<泛型>）
+>1.0.5及以下版本
 ~~~
 public  interface  UserDao extends EasyJdbcDao<User> {
 
