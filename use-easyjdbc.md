@@ -18,10 +18,8 @@ public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
 ~~~
 注意： 从1.0.4-beta以及1.0.6及以上版本
 >只需继承EasyJdbcDao<泛型>
->_`* 1. 
 ***
-`_无需继承实现类SimpleJdbcDao<泛型>
-~~~
+无需继承实现类SimpleJdbcDao<泛型>
 /**
   * 使用的注解,默认是@EasyDao 设置能使用@Repository注解,推荐@Repository
   */
