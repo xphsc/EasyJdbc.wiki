@@ -14,5 +14,7 @@
     * [4.3 分页查询](https://github.com/xphsc/easyjdbc/wiki/4.3-page-query)
 
 * [5.动态映射](https://github.com/xphsc/easyjdbc/wiki/5-dynamic-mapping)
+* [6.SQL注解](https://github.com/xphsc/easyjdbc/wiki/3.4-SQL-annotation)
+
+* [7.更新日志](https://github.com/xphsc/easyjdbc/wiki/changelog)
   
-* [6.更新日志](https://github.com/xphsc/easyjdbc/wiki/changelog)
