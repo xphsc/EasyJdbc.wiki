@@ -1,7 +1,8 @@
 更新日志
 
 1.0.6-beta
-* .解决只需继承EasyJdbcDao<泛型>
+* .可自定义接口使用注解查询
+* .只需继承公共查询类EasyJdbcDao<泛型>，无需继承实现类
 * .增加SQL注解查询@SqlSelect，@SqlSelectProvider（参数注解@SqlParam）
 
 
