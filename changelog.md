@@ -2,6 +2,7 @@
 ## 1.0.6-beta1
 * .优化整体代码
 * .优化查询FindByIds，DeleteByIds
+* .支持@SqlSelect，@SqlSelectProvider返回Map
 * .增加新增返回主键值方法 在EasyJdbcTemplate 新增返回主键值 insertKey方法
 * .增加SQL注解查询@SqlInsert，@SqlInsertProvider，SqlOptions，SqlUpdate，SqlUpdateProvider，SqlDelete，SqlDeleteProvider
 ## easyjdbc-spring-boot-starter 更新到 1.0.4-beta1版本
