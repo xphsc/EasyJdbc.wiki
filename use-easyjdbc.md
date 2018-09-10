@@ -33,6 +33,7 @@ public  interface  UserDao  {
 }
 /**
   * 使用的注解,默认是@EasyDao ,推荐@Repository
+ *  继承EasyJdbcDao<泛型>
   */
 @Repository
 public  interface  UserDao extends EasyJdbcDao<User> {
