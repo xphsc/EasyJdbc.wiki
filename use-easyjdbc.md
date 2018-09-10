@@ -36,7 +36,7 @@ public  interface  UserDao  {
   */
 @Repository
 public  interface  UserDao extends EasyJdbcDao<User> {
-
+// 注解SQL方法
 }
 
 
