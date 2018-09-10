@@ -22,6 +22,15 @@ public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
 只需继承EasyJdbcDao<泛型>无需继承实现类SimpleJdbcDao<泛型>
 支持注解SQL查询@SqlSelect，@SqlSelectProvider（参数注解@SqlParam）@SqlInsert，@SqlInsertProvider，SqlOptions，SqlUpdate，SqlUpdateProvider，SqlDelete，SqlDeleteProvider用法参考（[SQL注解详解](https://github.com/xphsc/easyjdbc/wiki/3.4-SQL-annotation)）
 ~~~
+
+/**
+  * 使用的注解,默认是@EasyDao ,推荐@Repository
+  */
+@Repository
+public  interface  UserDao  {
+// 注解SQL方法
+
+}
 /**
   * 使用的注解,默认是@EasyDao ,推荐@Repository
   */
@@ -29,7 +38,10 @@ public  class UserDaoImpl extends SimpleJdbcDao<User> implements UserDao {
 public  interface  UserDao extends EasyJdbcDao<User> {
 
 }
+
+
 ~~~
+
 ## 继承接口方法如下：
 ~~~
 EasyJdbcTemplate getEasyJdbcTemplate();  //增加 返回主键值方法insertKey（Object primaryKeyValue）
