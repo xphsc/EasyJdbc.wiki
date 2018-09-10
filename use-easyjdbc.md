@@ -32,7 +32,7 @@ public  interface  UserDao extends EasyJdbcDao<User> {
 ~~~
 ## 继承接口方法如下：
 ~~~
-EasyJdbcTemplate getEasyJdbcTemplate();
+EasyJdbcTemplate getEasyJdbcTemplate();  //增加 返回主键值方法insertKey（Object primaryKeyValue）
 
 int insert(Object persistent);
 
