@@ -1,6 +1,6 @@
 更新日志
 ## 1.0.6-beta2
-* .修复返回值Map判断造成@SqlSelect，@SqlSelectProvider注解返回类型空指针问题
+* .修复返回值Map判断造成@SqlSelect，@SqlSelectProvider注解返回类型单个Map或单对象空指针问题
 ## easyjdbc-spring-boot-starter 更新到 1.0.4-beta2版本
 * 升级easyjdbc到1.0.6-beta2
 ## 1.0.6-beta1
