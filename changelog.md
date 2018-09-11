@@ -1,12 +1,15 @@
 更新日志
+## 1.0.6-beta2
+* .修复返回值Map判断造成@SqlSelect，@SqlSelectProvider注解返回类型空指针问题
+## easyjdbc-spring-boot-starter 更新到 1.0.4-beta2版本
+* 升级easyjdbc到1.0.6-beta2
 ## 1.0.6-beta1
 * .优化整体代码
 * .优化查询FindByIds，DeleteByIds
 * .支持@SqlSelect，@SqlSelectProvider返回Map
 * .增加新增返回主键值方法 在EasyJdbcTemplate 新增返回主键值 insertKey方法
 * .增加SQL注解@SqlInsert，@SqlInsertProvider，SqlOptions，SqlUpdate，SqlUpdateProvider，SqlDelete，SqlDeleteProvider
-## easyjdbc-spring-boot-starter 更新到 1.0.4-beta1版本
-* 升级easyjdbc到1.0.6-beta1
+
 ## 1.0.6-beta
 * .可自定义接口使用注解查询
 * .只需继承公共查询类EasyJdbcDao<泛型>，无需继承实现类
