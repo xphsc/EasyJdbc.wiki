@@ -25,5 +25,7 @@ easyjdbc支持部分常用的JPA注解，使得经过注解的实体可以像Hib
 * [6.SQL注解](https://github.com/xphsc/easyjdbc/wiki/3.4-SQL-annotation)
 
 * [7.更新日志](https://github.com/xphsc/easyjdbc/wiki/changelog)
+* [8.easyjdbc集成例子](https://github.com/xphsc/easyjdbc-examples)
+
 
 ##  欢迎尝试！喜欢记得star哟~
