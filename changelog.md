@@ -1,8 +1,12 @@
 更新日志
+## 1.0.6
+* .修复注解SqlSelectProvider统计count 返回类型支持long
+* .优化整体代码
+* .降低JPA规范包persistence-api-1.0.2
+## easyjdbc-spring-boot-starter 更新到 1.0.4版本
+* 升级easyjdbc到1.0.6
 ## 1.0.6-beta2
 * .修复返回值Map判断造成@SqlSelect，@SqlSelectProvider注解返回类型单个Map或单对象空指针问题
-## easyjdbc-spring-boot-starter 更新到 1.0.4-beta2版本
-* 升级easyjdbc到1.0.6-beta2
 ## 1.0.6-beta1
 * .优化整体代码
 * .优化查询FindByIds，DeleteByIds
