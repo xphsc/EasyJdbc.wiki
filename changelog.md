@@ -1,7 +1,6 @@
 更新日志
 ## 1.0.6
 * .修复注解SqlSelectProvider统计count 返回类型支持long
-* .优化整体代码
 * .降低JPA规范包persistence-api-1.0.2
 ## easyjdbc-spring-boot-starter 更新到 1.0.4版本
 * 升级easyjdbc到1.0.6
