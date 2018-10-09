@@ -1,7 +1,7 @@
 更新日志
 ## 1.0.6.0
 * .代码优化
-* .紧急修复因改动Example造成Example链式空指针问题
+* .紧急修复1.0.6 版本因改动Example造成Example链式空指针问题
 ## easyjdbc-spring-boot-starter 更新到 1.0.5.0版本
 * 升级easyjdbc到1.0.6.0
 ## 1.0.6
