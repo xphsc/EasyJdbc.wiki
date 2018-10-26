@@ -1,12 +1,14 @@
 更新日志
-## 1.0.6.0
-* .代码优化
-* .紧急修复1.0.6 版本因改动Example造成Example链式空指针问题
-## easyjdbc-spring-boot-starter 更新到 1.0.5.0版本
-* 升级easyjdbc到1.0.6.0
-## 1.0.6
+## 1.0.6-RELEASE
+* .优化,删除多余代码
+* .修复bug
+## easyjdbc-spring-boot-starter 更新到 1.0.5-RELEASE版本
+* 升级easyjdbc到1.0.6-RELEASE
+## 1.0.6-1.0.6.0
 * .修复注解SqlSelectProvider统计count 返回类型支持long
 * .降低JPA规范包persistence-api-1.0.2
+* .代码优化
+* .紧急修复1.0.6 版本因改动Example造成Example链式空指针问题
 ## 1.0.6-beta2
 * .修复返回值Map判断造成@SqlSelect，@SqlSelectProvider注解返回类型单个Map或单对象空指针问题
 ## 1.0.6-beta1
