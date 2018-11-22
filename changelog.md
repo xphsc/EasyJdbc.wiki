@@ -1,4 +1,9 @@
 更新日志
+## 1.0.7
+* .优化，
+* .增加分页offset，limit
+## easyjdbc-spring-boot-starter 更新到 1.0.6版本
+* 升级easyjdbc到1.0.7
 ## 1.0.6-RELEASE
 * .优化,删除多余代码
 * .修复bug
