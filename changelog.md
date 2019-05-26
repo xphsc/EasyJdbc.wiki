@@ -1,4 +1,23 @@
 更新日志
+## Changes in version 2.0.0 (2019-05-26)
+---------------------------------------------
+* Support JDK1.8 function expression
+* Add Optional SQL Annotation Return
+* Add Example conditional expressions such as Example for example:
+Example example=userDao.example();
+Sorts sorts=new Sorts();
+sorts.sort(Sorts.Direction.ASC,User::getId);
+example.orderByClause(sorts);
+Example.Criteria C= example.createCriteria();
+C.andEqualTo(User::getId,2);
+## Changes in version 1.1.0 (2019-05-25)
+---------------------------------------------
+* 添加乐观锁和@version进行更新
+* 增加本地查询缓存并将useLocalCache设置为true或false
+* 增加showsql并将showsql设置为true或false
+*将updateWithNull、insertForkey、exists、cacheClear添加到easyjdbcao
+* 修复了注解@sqlupdate修改的多值问题
+* 代码结构整体优化
 ## 1.0.7
 * .优化，
 * .增加分页offset，limit
