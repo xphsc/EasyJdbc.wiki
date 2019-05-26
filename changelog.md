@@ -15,7 +15,7 @@ C.andEqualTo(User::getId,2);
 * 添加乐观锁和@version进行更新
 * 增加本地查询缓存并将useLocalCache设置为true或false
 * 增加showsql并将showsql设置为true或false
-*将updateWithNull、insertForkey、exists、cacheClear添加到easyjdbcao
+* 将updateWithNull、insertForkey、exists、cacheClear添加到easyjdbcao
 * 修复了注解@sqlupdate修改的多值问题
 * 代码结构整体优化
 ## 1.0.7
