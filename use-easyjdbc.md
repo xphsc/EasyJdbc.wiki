@@ -60,13 +60,13 @@ int deleteByIds(Iterable primaryKeyValues);
 int update(Object persistent);
 
 int batchUpdate(List<?> persistents);
-
+//1.0.7-1.0.9 过时，1.1.x-2.0.x 去除
 <T> T getByExample(Example example);
-
+//1.0.7-1.0.9 过时，1.1.x-2.0.x 去除
 <T> List<T> findByExample(Example example);
-
+//1.0.7-1.0.9 过时，1.1.x-2.0.x 去除
 int countByExample(Example example) ;
-
+//1.0.7-1.0.9 过时，1.1.x-2.0.x 去除
 <T> PageInfo<T> findByPage(Example example);
 
 <T> List<T> findAll();
@@ -80,4 +80,28 @@ int count();
 EasyJdbcSelector selector();
 
 Example example();
+
+
+    /**1.1.x及以上新增
+     * insertForKey and return primary key
+     *persistent  Persistent Entities
+     */
+    public Object insertForKey(Object persistent);
+  /**1.1.x及以上新增
+     *update by object
+     */
+    public int updateWithNull(T persistent);
+  /**1.1.x及以上新增
+     *update by object
+     */
+    public int updateWithNull(T persistent);
+ /**1.1.x及以上新增
+     *Cache cleanup
+     */
+    public void cacheClear();
+
+ /**2.0.x新增
+     *Optional objects based on primary key values
+     */
+    public Optional<T> getById(Serializable id);
 ~~~
