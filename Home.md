@@ -4,8 +4,14 @@
 [![APACHE 2 License](https://img.shields.io/badge/license-Apache2-blue.svg?style=flat)](LICENSE)
 ##
 easyjdbc支持部分常用的JPA注解，使得经过注解的实体可以像Hibernate,jpa一样进行增、删、改和获取。SQL构造工具、SQL注解、链式API等让查询操作更为灵活。动态实体映射使得各种查询不再需要写大量的RowMapper。
->> easyjdbc1.x 基于jdk1.7, easyjdbc2.x基于jdk1.8 函数表达式， SQL注解Optional返回 ,Example条件表达式
-
+>> easyjdbc1.x 基于jdk1.7, easyjdbc2.x基于jdk1.8 函数表达式， SQL注解Optional返回 ,Example条件表达式,例如
+~~~
+Sorts sorts=new Sorts();
+sorts.sort(Sorts.Direction.ASC,User::getId);
+example.orderByClause(sorts);
+Example.Criteria C= example.createCriteria();
+C.andEqualTo(User::getId,2);
+~~~
 
 ## 
 * [1.集成通用 easyjdbc](https://github.com/xphsc/easyjdbc/wiki/1.%E9%9B%86%E6%88%90%E9%80%9A%E7%94%A8easyjdbc)
