@@ -1,9 +1,9 @@
 更新日志
 ## Changes in version 2.0.0 (2019-05-26)
 ---------------------------------------------
-* Support JDK1.8 function expression
-* Add Optional SQL Annotation Return
-* Add Example conditional expressions such as Example for example:
+* 支持JDK1.8函数表达式
+* 添加Optional的SQL注解返回
+* 添加示Example条件表达式，例如示例：
 Example example=userDao.example();
 Sorts sorts=new Sorts();
 sorts.sort(Sorts.Direction.ASC,User::getId);
