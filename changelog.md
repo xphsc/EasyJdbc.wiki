@@ -3,7 +3,7 @@
 ---------------------------------------------
 * 支持JDK1.8函数表达式
 * 添加Optional的SQL注解返回
-* 添加示Example条件表达式，例如示例：
+* 添加Example 条件 函数 表达式，例如示例：
 Example example=userDao.example();
 Sorts sorts=new Sorts();
 sorts.sort(Sorts.Direction.ASC,User::getId);
