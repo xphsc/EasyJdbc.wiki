@@ -1,15 +1,14 @@
 更新日志
-## Changes in version 2.0.0-RELEASE- 2.0.1 (2019-06-22)
+## Changes in version 2.0.0-RELEASE-2.0.1 (2019-06-21~2019-06-22)
 ---------------------------------------------
 * bug fix@version导致空指针修改问题 #IY4UJ by  蜗牛de战争
-* 向easyjdbcao添加更新以通过传入初始化对象
+* 2.0.0-RELEASE 向easyjdbcao添加删除以通过传入初始化对象，2.0.1  修复delete
 * Overall optimization of code structure
-## Changes in version 1.1.1 (2019-06-21)
+## Changes in version 1.1.1-1.1.2 (2019-06-21~2019-06-22)
 ---------------------------------------------
 * bug fix@version导致空指针修改问题 #IY4UJ by  蜗牛de战争
-* 向easyjdbcao添加更新以通过传入初始化对象
+* 1.1.1 向easyjdbcao添加删除以通过传入初始化对象，1.1.2  修复delete
 * Overall optimization of code structure
-
 ## Changes in version 2.0.0 (2019-05-26)
 ---------------------------------------------
 * 支持JDK1.8函数表达式
