@@ -1,7 +1,7 @@
 更新日志
 ## Changes in version 2.0.2 (2019-07-14)
 ---------------------------------------------
-* bug fix返回Map泛型类型转换问题（Map->Map<string，object>）
+* bug fix SQL注解查询返回Map泛型类型转换问题（Map->Map<string，object>）
 ## Changes in version 2.0.0-RELEASE-2.0.1 (2019-06-21~2019-06-22)
 ---------------------------------------------
 * bug fix@version导致空指针修改问题 #IY4UJ by  蜗牛de战争
