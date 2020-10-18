@@ -1,4 +1,16 @@
 更新日志
+===================================
+Changes in version 2.0.5
+---------------------------------------------
+* Fix bugs The public method findall transfers the attribute offset of pageinfo class ;
+* Remove unnecessary methods and classes
+* Add insert to filter empty inserts
+* Add annotations @ createddate and @ modifieddate to fill in date values for insert and update, respectively
+---------------------------------------------
+Changes in version 2.0.4
+---------------------------------------------
+* Fix bugs annotation sqloptions failure
+* Fix bugs annotation sqlupdate condition parameter
 ## Changes in version 2.0.2 (2019-07-14)
 ---------------------------------------------
 * bug fix SQL注解查询返回Map泛型类型转换问题（Map->Map<string，object>）
