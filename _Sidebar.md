@@ -15,6 +15,6 @@
 
 * [5.动态映射](https://github.com/xphsc/easyjdbc/wiki/5-dynamic-mapping)
 * [6.SQL注解](https://github.com/xphsc/easyjdbc/wiki/3.4-SQL-annotation)
-
-* [7.更新日志](https://github.com/xphsc/easyjdbc/wiki/changelog)
+* [7.审计注解](https://github.com/xphsc/EasyJdbc/wiki/7.auditing)
+* [8.更新日志](https://github.com/xphsc/easyjdbc/wiki/changelog)
   
