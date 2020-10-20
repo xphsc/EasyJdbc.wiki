@@ -1,5 +1,11 @@
 更新日志
 ===================================
+Changes in version 2.0.6
+---------------------------------------------
+* Fix bugs Paging method sends pageinfo object parameters pagenum and PageSize an error;
+* The count method passes in the SQL statement to filter the header space
+* Fix bugs caused by version 2.0.5
+---------------------------------------------
 Changes in version 2.0.5
 ---------------------------------------------
 * Fix bugs The public method findall transfers the attribute offset of pageinfo class ;
